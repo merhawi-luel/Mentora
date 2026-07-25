@@ -1,0 +1,48 @@
+# Mentora - Tutor Matching Platform
+
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+.yarn/*
+
+# Environment
+.env
+.env*.local
+.env.development
+.env.production
+
+# Build outputs
+dist/
+.next/
+build/
+out/
+*.tsbuildinfo
+
+# Database
+*.db
+*.db-journal
+
+# Uploads
+uploads/
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+*.pem
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Testing
+coverage/
+
+# Vercel
+.vercel
+
